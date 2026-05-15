@@ -1,8 +1,7 @@
 # Cove Single Extension Template
 
-Use this template when one repository owns one Cove extension. On GitHub, mark
-this repository as a template repository and create new extensions with the
-**Use this template** button.
+Use this template when one repository owns one Cove extension. On GitHub, 
+create new extensions with the **Use this template** button.
 
 After creating a repository from the template, replace the example extension ID,
 namespaces, manifest fields, and release workflow `EXTENSION_ID` with your real
